@@ -1,0 +1,257 @@
+// [
+//   {
+//     "id": "p001",
+//     "slug": "bamboo-dish-brush",
+//     "title": "Bamboo Dish Brush",
+//     "sku": "RV-DB-001",
+//     "price": 18.00,
+//     "salePrice": 14.00,
+//     "badges": ["Best Seller", "Sale"],
+//     "images": [
+//       "https://images.pexels.com/photos/6929264/pexels-photo-6929264.jpeg?auto=compress&cs=tinysrgb&w=800",
+//       "https://images.pexels.com/photos/6195109/pexels-photo-6195109.jpeg?auto=compress&cs=tinysrgb&w=800"
+//     ],
+//     "categories": ["kitchen"],
+//     "sizes": ["Medium", "Large"],
+//     "description": "Eco-friendly bamboo dish brush with replaceable head for sustainable kitchen cleaning.",
+//     "info": {
+//       "productInfo": "Made from sustainably sourced bamboo with natural bristles. Replaceable brush head extends product life. Care: Rinse after use, air dry.",
+//       "refund": "30-day returns for unused items with original packaging and receipt.",
+//       "shipping": "Ships in 2–5 business days via eco-friendly packaging."
+//     },
+//     "createdAt": "2024-12-15"
+//   },
+//   {
+//     "id": "p002",
+//     "slug": "zero-waste-soap-bar",
+//     "title": "Zero Waste Soap Bar",
+//     "sku": "RV-SB-002",
+//     "price": 12.00,
+//     "badges": ["Vegan"],
+//     "images": [
+//       "https://images.pexels.com/photos/4465831/pexels-photo-4465831.jpeg?auto=compress&cs=tinysrgb&w=800",
+//       "https://images.pexels.com/photos/7262774/pexels-photo-7262774.jpeg?auto=compress&cs=tinysrgb&w=800"
+//     ],
+//     "categories": ["bath"],
+//     "sizes": ["Small", "Medium"],
+//     "description": "Gentle, plastic-free soap bar made with organic ingredients and essential oils.",
+//     "info": {
+//       "productInfo": "Handcrafted with organic coconut oil, shea butter, and lavender essential oil. No synthetic fragrances or harsh chemicals.",
+//       "refund": "30-day returns for unused items with original packaging and receipt.",
+//       "shipping": "Ships in 2–5 business days via eco-friendly packaging."
+//     },
+//     "createdAt": "2024-12-10"
+//   },
+//   {
+//     "id": "p003",
+//     "slug": "reusable-water-bottle",
+//     "title": "Stainless Steel Water Bottle",
+//     "sku": "RV-WB-003",
+//     "price": 32.00,
+//     "badges": ["Best Seller"],
+//     "images": [
+//       "https://images.pexels.com/photos/3737582/pexels-photo-3737582.jpeg?auto=compress&cs=tinysrgb&w=800",
+//       "https://images.pexels.com/photos/4099354/pexels-photo-4099354.jpeg?auto=compress&cs=tinysrgb&w=800"
+//     ],
+//     "categories": ["on-the-go"],
+//     "sizes": ["Small", "Medium", "Large"],
+//     "description": "Double-walled stainless steel bottle that keeps drinks cold for 24h or hot for 12h.",
+//     "info": {
+//       "productInfo": "18/8 food-grade stainless steel construction. Double-wall vacuum insulation. Leak-proof cap with carry loop.",
+//       "refund": "30-day returns for unused items with original packaging and receipt.",
+//       "shipping": "Ships in 2–5 business days via eco-friendly packaging."
+//     },
+//     "createdAt": "2024-12-08"
+//   },
+//   {
+//     "id": "p004",
+//     "slug": "organic-cotton-produce-bags",
+//     "title": "Organic Cotton Produce Bags Set",
+//     "sku": "RV-PB-004",
+//     "price": 24.00,
+//     "salePrice": 19.00,
+//     "badges": ["Sale", "Organic"],
+//     "images": [
+//       "https://images.pexels.com/photos/9301814/pexels-photo-9301814.jpeg?auto=compress&cs=tinysrgb&w=800",
+//       "https://images.pexels.com/photos/4465831/pexels-photo-4465831.jpeg?auto=compress&cs=tinysrgb&w=800"
+//     ],
+//     "categories": ["on-the-go"],
+//     "sizes": ["Small", "Medium", "Large"],
+//     "description": "Set of 5 organic cotton mesh bags for plastic-free grocery shopping.",
+//     "info": {
+//       "productInfo": "Made from certified organic cotton mesh. Set includes 2 small, 2 medium, 1 large bag. Machine washable.",
+//       "refund": "30-day returns for unused items with original packaging and receipt.",
+//       "shipping": "Ships in 2–5 business days via eco-friendly packaging."
+//     },
+//     "createdAt": "2024-12-12"
+//   },
+//   {
+//     "id": "p005",
+//     "slug": "bamboo-toothbrush",
+//     "title": "Bamboo Toothbrush Pack",
+//     "sku": "RV-TB-005",
+//     "price": 16.00,
+//     "badges": ["Biodegradable"],
+//     "images": [
+//       "https://images.pexels.com/photos/4465831/pexels-photo-4465831.jpeg?auto=compress&cs=tinysrgb&w=800",
+//       "https://images.pexels.com/photos/6195109/pexels-photo-6195109.jpeg?auto=compress&cs=tinysrgb&w=800"
+//     ],
+//     "categories": ["bath"],
+//     "sizes": ["Medium"],
+//     "description": "Pack of 4 biodegradable bamboo toothbrushes with soft bristles.",
+//     "info": {
+//       "productInfo": "Handles made from sustainably harvested bamboo. Soft BPA-free bristles. Individually wrapped for hygiene.",
+//       "refund": "30-day returns for unused items with original packaging and receipt.",
+//       "shipping": "Ships in 2–5 business days via eco-friendly packaging."
+//     },
+//     "createdAt": "2024-12-05"
+//   },
+//   {
+//     "id": "p006",
+//     "slug": "silicone-food-storage-bags",
+//     "title": "Silicone Food Storage Bags",
+//     "sku": "RV-FS-006",
+//     "price": 28.00,
+//     "badges": ["Reusable"],
+//     "images": [
+//       "https://images.pexels.com/photos/4465831/pexels-photo-4465831.jpeg?auto=compress&cs=tinysrgb&w=800",
+//       "https://images.pexels.com/photos/7262774/pexels-photo-7262774.jpeg?auto=compress&cs=tinysrgb&w=800"
+//     ],
+//     "categories": ["kitchen"],
+//     "sizes": ["Small", "Medium", "Large"],
+//     "description": "Set of 6 platinum silicone bags for safe food storage and meal prep.",
+//     "info": {
+//       "productInfo": "Food-grade platinum silicone. Freezer, microwave, and dishwasher safe. Airtight seal keeps food fresh longer.",
+//       "refund": "30-day returns for unused items with original packaging and receipt.",
+//       "shipping": "Ships in 2–5 business days via eco-friendly packaging."
+//     },
+//     "createdAt": "2024-12-01"
+//   },
+//   {
+//     "id": "p007",
+//     "slug": "natural-sea-sponge",
+//     "title": "Natural Sea Sponge",
+//     "sku": "RV-SS-007",
+//     "price": 15.00,
+//     "badges": ["Natural"],
+//     "images": [
+//       "https://images.pexels.com/photos/7262774/pexels-photo-7262774.jpeg?auto=compress&cs=tinysrgb&w=800",
+//       "https://images.pexels.com/photos/4465831/pexels-photo-4465831.jpeg?auto=compress&cs=tinysrgb&w=800"
+//     ],
+//     "categories": ["bath"],
+//     "sizes": ["Small", "Medium"],
+//     "description": "Sustainably harvested natural sea sponge for gentle body care.",
+//     "info": {
+//       "productInfo": "Harvested from sustainable sources. Naturally antibacterial and hypoallergenic. Softens when wet for gentle exfoliation.",
+//       "refund": "30-day returns for unused items with original packaging and receipt.",
+//       "shipping": "Ships in 2–5 business days via eco-friendly packaging."
+//     },
+//     "createdAt": "2024-11-28"
+//   },
+//   {
+//     "id": "p008",
+//     "slug": "stainless-steel-straws",
+//     "title": "Stainless Steel Straw Set",
+//     "sku": "RV-ST-008",
+//     "price": 14.00,
+//     "badges": ["Best Seller"],
+//     "images": [
+//       "https://images.pexels.com/photos/3737582/pexels-photo-3737582.jpeg?auto=compress&cs=tinysrgb&w=800",
+//       "https://images.pexels.com/photos/4099354/pexels-photo-4099354.jpeg?auto=compress&cs=tinysrgb&w=800"
+//     ],
+//     "categories": ["on-the-go"],
+//     "sizes": ["Medium"],
+//     "description": "Set of 4 reusable stainless steel straws with cleaning brush and case.",
+//     "info": {
+//       "productInfo": "Food-grade stainless steel. Set includes 2 straight, 2 bent straws, cleaning brush, and canvas carrying case.",
+//       "refund": "30-day returns for unused items with original packaging and receipt.",
+//       "shipping": "Ships in 2–5 business days via eco-friendly packaging."
+//     },
+//     "createdAt": "2024-11-25"
+//   },
+//   {
+//     "id": "p009",
+//     "slug": "beeswax-food-wraps",
+//     "title": "Beeswax Food Wraps",
+//     "sku": "RV-FW-009",
+//     "price": 22.00,
+//     "badges": ["Organic"],
+//     "images": [
+//       "https://images.pexels.com/photos/9301814/pexels-photo-9301814.jpeg?auto=compress&cs=tinysrgb&w=800",
+//       "https://images.pexels.com/photos/6929264/pexels-photo-6929264.jpeg?auto=compress&cs=tinysrgb&w=800"
+//     ],
+//     "categories": ["kitchen"],
+//     "sizes": ["Small", "Medium", "Large"],
+//     "description": "Set of 5 organic beeswax wraps to replace plastic wrap in your kitchen.",
+//     "info": {
+//       "productInfo": "Made with organic cotton fabric, sustainably sourced beeswax, jojoba oil, and tree resin. Naturally antimicrobial.",
+//       "refund": "30-day returns for unused items with original packaging and receipt.",
+//       "shipping": "Ships in 2–5 business days via eco-friendly packaging."
+//     },
+//     "createdAt": "2024-11-20"
+//   },
+//   {
+//     "id": "p010",
+//     "slug": "wooden-cutlery-set",
+//     "title": "Wooden Cutlery Travel Set",
+//     "sku": "RV-WC-010",
+//     "price": 18.00,
+//     "badges": ["Travel Ready"],
+//     "images": [
+//       "https://images.pexels.com/photos/6195109/pexels-photo-6195109.jpeg?auto=compress&cs=tinysrgb&w=800",
+//       "https://images.pexels.com/photos/6929264/pexels-photo-6929264.jpeg?auto=compress&cs=tinysrgb&w=800"
+//     ],
+//     "categories": ["on-the-go"],
+//     "sizes": ["Medium"],
+//     "description": "Portable bamboo cutlery set with carrying case for sustainable dining on-the-go.",
+//     "info": {
+//       "productInfo": "Includes fork, knife, spoon, chopsticks, and cleaning brush in a compact canvas case. Made from sustainably sourced bamboo.",
+//       "refund": "30-day returns for unused items with original packaging and receipt.",
+//       "shipping": "Ships in 2–5 business days via eco-friendly packaging."
+//     },
+//     "createdAt": "2024-11-15"
+//   },
+//   {
+//     "id": "p011",
+//     "slug": "glass-storage-containers",
+//     "title": "Glass Storage Container Set",
+//     "sku": "RV-GS-011",
+//     "price": 45.00,
+//     "salePrice": 38.00,
+//     "badges": ["Sale", "Best Seller"],
+//     "images": [
+//       "https://images.pexels.com/photos/4465831/pexels-photo-4465831.jpeg?auto=compress&cs=tinysrgb&w=800",
+//       "https://images.pexels.com/photos/7262774/pexels-photo-7262774.jpeg?auto=compress&cs=tinysrgb&w=800"
+//     ],
+//     "categories": ["kitchen"],
+//     "sizes": ["Small", "Medium", "Large"],
+//     "description": "Set of 8 borosilicate glass containers with airtight bamboo lids.",
+//     "info": {
+//       "productInfo": "Heat-resistant borosilicate glass with leak-proof bamboo lids. Oven, microwave, and dishwasher safe (lids hand wash only).",
+//       "refund": "30-day returns for unused items with original packaging and receipt.",
+//       "shipping": "Ships in 2–5 business days via eco-friendly packaging."
+//     },
+//     "createdAt": "2024-11-10"
+//   },
+//   {
+//     "id": "p012",
+//     "slug": "organic-loofah-sponge",
+//     "title": "Organic Loofah Sponge",
+//     "sku": "RV-LS-012",
+//     "price": 8.00,
+//     "badges": ["Biodegradable", "Natural"],
+//     "images": [
+//       "https://images.pexels.com/photos/7262774/pexels-photo-7262774.jpeg?auto=compress&cs=tinysrgb&w=800",
+//       "https://images.pexels.com/photos/4465831/pexels-photo-4465831.jpeg?auto=compress&cs=tinysrgb&w=800"
+//     ],
+//     "categories": ["bath"],
+//     "sizes": ["Medium"],
+//     "description": "100% natural loofah sponge for gentle exfoliation and body care.",
+//     "info": {
+//       "productInfo": "Made from the loofah plant (luffa cylindrica). Naturally antimicrobial and biodegradable. Softens in warm water.",
+//       "refund": "30-day returns for unused items with original packaging and receipt.",
+//       "shipping": "Ships in 2–5 business days via eco-friendly packaging."
+//     },
+//     "createdAt": "2024-11-05"
+//   }
+// ]

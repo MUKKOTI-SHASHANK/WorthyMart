@@ -1,0 +1,226 @@
+
+
+
+
+
+
+
+
+
+
+
+
+[
+  {
+    "id": "c001",
+    "slug": "copper-electrical-wire",
+    "title": "Copper Electrical Wire",
+    "sku": "CN-WR-001",
+    "price": 1200.00,
+    "salePrice": 1050.00,
+    "badges": ["Best Seller", "Sale"],
+    "images": [
+      "https://5.imimg.com/data5/SELLER/Default/2025/1/480676615/DI/SY/UY/3584892/three-core-high-voltage-cable-500x500.jpg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/2389146/pexels-photo-2389146.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "categories": ["wiring"],
+    "sizes": ["50m", "100m"],
+    "description": "High-quality copper electrical wire suitable for residential and commercial wiring.",
+    "info": {
+      "productInfo": "Made from pure copper for better conductivity. PVC insulation for durability. Ideal for indoor wiring.",
+      "refund": "10-day return policy for unused rolls in original packaging.",
+      "shipping": "Ships in 3–7 business days with secure packaging."
+    },
+    "createdAt": "2024-12-15"
+  },
+  {
+    "id": "c002",
+    "slug": "led-panel-light",
+    "title": "LED Panel Light",
+    "sku": "CN-LP-002",
+    "price": 850.00,
+    "badges": ["Energy Saver"],
+    "images": [
+      "https://images.pexels.com/photos/112811/pexels-photo-112811.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/112812/pexels-photo-112812.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "categories": ["lighting"],
+    "sizes": ["12W", "18W", "24W"],
+    "description": "Energy-efficient LED panel light for modern interiors and office spaces.",
+    "info": {
+      "productInfo": "Slim design with aluminum frame. High brightness and low power consumption. 50,000-hour lifespan.",
+      "refund": "10-day return policy for unused products in original packaging.",
+      "shipping": "Ships in 2–5 business days in protective packaging."
+    },
+    "createdAt": "2024-12-10"
+  },
+  {
+    "id": "c003",
+    "slug": "emulsion-wall-paint",
+    "title": "Premium Emulsion Wall Paint",
+    "sku": "CN-PT-003",
+    "price": 1800.00,
+    "badges": ["Best Seller"],
+    "images": [
+      "https://www.nobroker.in/blog/wp-content/uploads/2023/09/Apcolite-Premium-Emulsion-Paint-1.jpg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/276529/pexels-photo-276529.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "categories": ["paints"],
+    "sizes": ["1L", "4L", "10L"],
+    "description": "High-quality washable emulsion paint for smooth wall finishes.",
+    "info": {
+      "productInfo": "Low VOC and eco-friendly formula. Offers superior coverage and stain resistance.",
+      "refund": "10-day return policy for sealed containers.",
+      "shipping": "Ships in 3–6 business days in leak-proof packaging."
+    },
+    "createdAt": "2024-12-08"
+  },
+  {
+    "id": "c004",
+    "slug": "pvc-water-pipe",
+    "title": "PVC Water Pipe",
+    "sku": "CN-PV-004",
+    "price": 220.00,
+    "salePrice": 180.00,
+    "badges": ["Sale", "Durable"],
+    "images": [
+      "https://5.imimg.com/data5/SELLER/Default/2021/3/HG/RP/NS/51485440/pvc-water-pipes.jpg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/262979/pexels-photo-262979.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "categories": ["plumbing"],
+    "sizes": ["1-inch", "2-inch", "3-inch"],
+    "description": "Durable PVC water pipe ideal for plumbing and irrigation systems.",
+    "info": {
+      "productInfo": "Lightweight, rust-proof, and leak-resistant. Ideal for both residential and commercial use.",
+      "refund": "10-day return policy for unused pipes.",
+      "shipping": "Ships in 2–5 business days."
+    },
+    "createdAt": "2024-12-12"
+  },
+  {
+    "id": "c005",
+    "slug": "modular-switch-board",
+    "title": "Modular Switch Board",
+    "sku": "CN-SW-005",
+    "price": 450.00,
+    "badges": ["Shockproof"],
+    "images": [
+      "https://d32zxht0g2dn3w.cloudfront.net/s3fs-public/2024-01/flat-switch.png?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1616472/pexels-photo-1616472.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "categories": ["electrical"],
+    "sizes": ["2-module", "4-module", "6-module"],
+    "description": "High-quality modular switch board for safe and stylish interiors.",
+    "info": {
+      "productInfo": "Flame-retardant material, smooth operation, long-lasting durability.",
+      "refund": "10-day return policy for unused items.",
+      "shipping": "Ships in 3–6 business days."
+    },
+    "createdAt": "2024-12-05"
+  },
+  {
+    "id": "c006",
+    "slug": "cement-bag",
+    "title": "Portland Cement Bag",
+    "sku": "CN-CM-006",
+    "price": 350.00,
+    "badges": ["Heavy Duty"],
+      "images": [
+        "/src/asserts/portlandcement.png",
+        "https://images.pexels.com/photos/8470259/pexels-photo-8470259.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+    "categories": ["construction-material"],
+    "sizes": ["50kg"],
+    "description": "High-strength Portland cement suitable for construction and repair work.",
+    "info": {
+      "productInfo": "ISI-certified cement for superior durability and strength in structures.",
+      "refund": "No return policy for opened bags.",
+      "shipping": "Ships in 2–4 business days."
+    },
+    "createdAt": "2024-12-01"
+  },
+  {
+    "id": "c007",
+    "slug": "steel-rods",
+    "title": "TMT Steel Rods",
+    "sku": "CN-SR-007",
+    "price": 580.00,
+    "badges": ["Strong"],
+    "images": [
+      "https://images.pexels.com/photos/7766544/pexels-photo-7766544.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/7766543/pexels-photo-7766543.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "categories": ["construction-material"],
+    "sizes": ["8mm", "10mm", "12mm"],
+    "description": "High-quality TMT steel rods for strong and durable construction.",
+    "info": {
+      "productInfo": "Corrosion-resistant, ISI-certified TMT bars for structural strength.",
+      "refund": "10-day return policy for unused pieces.",
+      "shipping": "Ships in 3–7 business days."
+    },
+    "createdAt": "2024-11-28"
+  },
+  {
+    "id": "c008",
+    "slug": "door-hinges",
+    "title": "Stainless Steel Door Hinges",
+    "sku": "CN-DH-008",
+    "price": 120.00,
+    "badges": ["Rustproof"],
+    "images": [
+      "https://images.pexels.com/photos/280232/pexels-photo-280232.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/280233/pexels-photo-280233.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "categories": ["hardware"],
+    "sizes": ["3-inch", "4-inch", "5-inch"],
+    "description": "Durable stainless steel door hinges for smooth operation and longevity.",
+    "info": {
+      "productInfo": "Rust-resistant, heavy-duty stainless steel construction.",
+      "refund": "10-day return policy for unused items.",
+      "shipping": "Ships in 2–4 business days."
+    },
+    "createdAt": "2024-11-25"
+  },
+  {
+    "id": "c009",
+    "slug": "bathroom-faucet",
+    "title": "Chrome Finish Bathroom Faucet",
+    "sku": "CN-BF-009",
+    "price": 950.00,
+    "badges": ["Premium"],
+    "images": [
+      "https://images.pexels.com/photos/280232/pexels-photo-280232.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/112811/pexels-photo-112811.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "categories": ["bathroom-fittings"],
+    "sizes": ["Standard"],
+    "description": "Stylish chrome-plated faucet for modern bathrooms.",
+    "info": {
+      "productInfo": "Made from high-quality brass with chrome finish. Leak-proof design.",
+      "refund": "10-day return policy for unused items.",
+      "shipping": "Ships in 3–5 business days."
+    },
+    "createdAt": "2024-11-20"
+  },
+  {
+    "id": "c010",
+    "slug": "safety-helmet",
+    "title": "Construction Safety Helmet",
+    "sku": "CN-SH-010",
+    "price": 250.00,
+    "badges": ["Safety"],
+    "images": [
+      "https://images.pexels.com/photos/280232/pexels-photo-280232.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/280233/pexels-photo-280233.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "categories": ["safety"],
+    "sizes": ["Standard"],
+    "description": "Durable safety helmet for construction workers and site supervisors.",
+    "info": {
+      "productInfo": "Impact-resistant material with adjustable straps for comfort.",
+      "refund": "10-day return policy for unused items.",
+      "shipping": "Ships in 2–4 business days."
+    },
+    "createdAt": "2024-11-15"
+  }
+]
