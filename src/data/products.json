@@ -126,7 +126,7 @@
     "price": 350.00,
     "badges": ["Heavy Duty"],
       "images": [
-        "/src/public/asserts/portlandcement.png?auto=compress&cs=tinysrgb&w=800",
+        "https://ik.imagekit.io/8a4ptvmba/portlandcement.png?auto=compress&cs=tinysrgb&w=800",
         "https://images.pexels.com/photos/8470259/pexels-photo-8470259.jpeg?auto=compress&cs=tinysrgb&w=800"
       ],
     "categories": ["construction-material"],
