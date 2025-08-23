@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import useCartStore from '../store/cart';
-import worthmartLogo from '../asserts/worthmart_daylight.png';
+import worthmartLogo from '../public/asserts/worthmart_daylight.png';
 
 const Header = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);

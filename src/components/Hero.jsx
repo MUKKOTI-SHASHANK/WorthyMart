@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { useState, useEffect } from 'react';
-import heroBg from '../asserts/Hero_page.jpeg';
+import heroBg from '../public/asserts/Hero_page.jpeg';
 
 const Hero = ({ title, subtitle, ctaLabel, ctaHref }) => {
   const [scrollY, setScrollY] = useState(0);
